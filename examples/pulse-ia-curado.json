@@ -1,0 +1,460 @@
+{
+ "mode": "recente",
+ "date": "17-11-2026",
+ "generated_at": "17/11/2026 16:17",
+ "sources": [
+  {
+   "name": "arXiv cs.AI",
+   "url": "https://arxiv.org/list/cs.AI/recent",
+   "status": "ok",
+   "count": 30
+  },
+  {
+   "name": "VentureBeat AI",
+   "url": "https://venturebeat.com/category/ai/",
+   "status": "ok",
+   "count": 7
+  }
+ ],
+ "items": [
+  {
+   "title": "CivilBench: Benchmarking Vision-Language Models for Multimodal Information Integration in Civil Engineering",
+   "summary": "Artificial intelligence (AI), particularly large language models (LLMs) and vision-language models (VLMs), is increasingly applied in civil and structural engineering for disaster assessment, structural analysis, and engineering decision support. However, the extent to which current VLMs possess the reasoning capabilities required for reliable engineering judgments remains unclear. In this work, we introduce…",
+   "url": "https://arxiv.org/abs/2611.21105v1",
+   "source": "arXiv cs.AI",
+   "date": "2026-11-16"
+  },
+  {
+   "title": "Counting What Matters: Reducing Redundant Object Detections in Overlapping UAV Mapping Imagery for Disaster Response",
+   "summary": "UAV mapping flights enable rapid aerial reconnaissance of large-scale incident sites in civil protection. However, the image overlap required for orthophoto generation causes every physical object to be detected multiple times across images, while dynamic objects may be omitted from or duplicated in the resulting orthomosaic. Analysis based on the orthophoto alone is therefore structurally insufficient. We address…",
+   "url": "https://arxiv.org/abs/2611.21076v1",
+   "source": "arXiv cs.AI",
+   "date": "2026-11-16"
+  },
+  {
+   "title": "Sage S2.1 Flash Technical Report",
+   "summary": "We introduce Sage S1.5 Flash, a 320-billion-parameter general-purpose mixture-of-experts model designed to reason over scientific evidence and act in interactive environments. Sage Sci-Perception uses dedicated encoders for molecular graphs and biological sequences and represents spectra as ordered patches of measurements. Modality-specific projectors map these representations into the input space of a shared…",
+   "url": "https://arxiv.org/abs/2611.21072v1",
+   "source": "arXiv cs.AI",
+   "date": "2026-11-16"
+  },
+  {
+   "title": "Jev-as-a-Reward: Validating Probabilistic Safety Judges for Reinforcement Learning",
+   "summary": "Probabilistic safety judges return the probability of a safety label and cheaply score reinforcement learning rollouts. A confidence gate sends only uncertain verdicts to a stronger LLM judge, which leaves confidently passed harm in a blind spot. Policies can exploit this blind spot, and commercial judges release new versions. We propose a protocol that validates such a judge before and during training, separates…",
+   "url": "https://arxiv.org/abs/2611.20955v1",
+   "source": "arXiv cs.AI",
+   "date": "2026-11-16"
+  },
+  {
+   "title": "SciResearch-Eval: Evaluating Scientific Judgment in Autonomous Experimental Agents",
+   "summary": "We introduce SciResearch-Eval, an interactive benchmark of scientific judgment built on a standard laboratory problem: measuring a material's thermal properties by heating it and fitting a heat-conduction simulator. An agent designs its own experiments, uses a supplied simulator that may be under-resolved or physically wrong, and reports each property with a 95% interval. To our knowledge it is the first benchmark…",
+   "url": "https://arxiv.org/abs/2611.21541v1",
+   "source": "arXiv cs.AI",
+   "date": "2026-11-16"
+  },
+  {
+   "title": "Safe Resemblance, Silent Propagation: Limits of Text-Similarity Guardrails for AI Agent Safety",
+   "summary": "When AI agents relay information to one another, an output can preserve an injected instruction's effect on downstream agents even after its wording changes, yet legitimate quotation and template reuse can produce high textual overlap with the source, so text-similarity guardrails that attempt to flag the former risk conflating these two cases. We test this distinction using DonkeyRail, a public classifier combining…",
+   "url": "https://arxiv.org/abs/2611.21520v1",
+   "source": "arXiv cs.AI",
+   "date": "2026-11-16"
+  },
+  {
+   "title": "Harness Leverage Across Model Size: A Ladder of Five Local Agent Harnesses from 0.75B to 4.7B",
+   "summary": "A harness turns a model into a system that completes tasks: it builds the prompt, exposes tools and decides when work is done. Harness comparisons hold the model fixed. Model comparisons hold the harness fixed. We vary both: five shipped harnesses, 18 artifact-producing tasks, four locally deployable open-weight models from 0.75B to 4.7B and a 35.5B anchor, with one deterministic checker scoring all 360 ladder…",
+   "url": "https://arxiv.org/abs/2611.21407v1",
+   "source": "arXiv cs.AI",
+   "date": "2026-11-16"
+  },
+  {
+   "title": "InclusionMed: Benchmarking AI for Inclusive Healthcare",
+   "summary": "Advancing medical AI for inclusive healthcare requires evaluation across diverse healthcare roles, tasks, and care settings, but benchmark coverage remains uneven. We introduce InclusionMed, an open medical AI evaluation initiative for inclusive healthcare. The InclusionMed Atlas organizes benchmarks across three healthcare roles and three AI capabilities. For the first release, we selected four public benchmarks…",
+   "url": "https://arxiv.org/abs/2611.21218v1",
+   "source": "arXiv cs.AI",
+   "date": "2026-11-16"
+  },
+  {
+   "title": "System 1 agents: a method for local, reliable and fast agentic AI",
+   "summary": "Agentic artificial intelligence could automate analyses of sensitive clinical data, but current agents depend on large language models (LLMs). Cloud LLMs expose patient data. Local LLMs hallucinate, and an invented value in a tool call propagates through every later step. Here we present a method to build System 1 agents: local agents that call tools without generating text. A deterministic compiler turns each…",
+   "url": "https://arxiv.org/abs/2611.21053v1",
+   "source": "arXiv cs.AI",
+   "date": "2026-11-16"
+  },
+  {
+   "title": "Hivemind: A Federated Protocol for AI-Mediated Tacit Knowledge Sharing in Organisations",
+   "summary": "This paper presents Hivemind, a federated protocol that enables AI agents to exchange tacit knowledge on behalf of their users, asynchronously and without requiring any direct human interaction. Individual AI memory systems capture the decisions, reasoning, and contextual knowledge that surface during AI-assisted work. Hivemind creates the shared space in which this captured knowledge can flow between individuals…",
+   "url": "https://arxiv.org/abs/2611.20988v1",
+   "source": "arXiv cs.AI",
+   "date": "2026-11-16"
+  },
+  {
+   "title": "Subprocess-Constrained Markov Decision Processes",
+   "summary": "Constrained Markov decision processes (CMDPs) typically bound expected cumulative cost from an initial state. Such a guarantee can be insufficient when a policy must remain feasible after every history it may encounter. We introduce \\emph{subprocess-constrained MDPs} (S-CMDPs), which require the expected discounted cost of each continuation, conditional on any reachable history, to satisfy a bound determined by the…",
+   "url": "https://arxiv.org/abs/2611.21471v1",
+   "source": "arXiv cs.AI",
+   "date": "2026-11-16"
+  },
+  {
+   "title": "Generative AI and the Crisis of Higher Education Assessments: Examining 'AI-Proofing' Strategies for College-Level Assessments",
+   "summary": "Higher education is confronting an academic-integrity challenge unlike any in its history. Students can now outsource homework, take-home assignments, and online examinations to large language models (LLMs) that complete them in seconds. Existing research on evaluating LLM performance on academic assessments has focused largely on standardized examinations, or on questions from college-level courses drawn from a…",
+   "url": "https://arxiv.org/abs/2611.21476v1",
+   "source": "arXiv cs.AI",
+   "date": "2026-11-16"
+  },
+  {
+   "title": "Hilbert States for Decision-Making under Partial Observability",
+   "summary": "Decision-making under partial observability can be fundamentally limited by information, even with known dynamics: distinct physical states can induce the same observation history while favoring different actions. We study three questions: when is full-state optimality unattainable, what information exactly preserves the best observation-based decision, and how does finite-data learning affect reliability? First, we…",
+   "url": "https://arxiv.org/abs/2611.20970v1",
+   "source": "arXiv cs.AI",
+   "date": "2026-11-16"
+  },
+  {
+   "title": "Right Reason, Wrong Advice: Evaluating Recourse in LLM Explanations of Denied Requests",
+   "summary": "Language models increasingly write the explanations people receive when a rule system denies their request. If several rules deny the request independently, an explanation can name a true reason and still leave the person denied after they fix it. We call the missing property recourse validity: changing what the explanation cites, without changing what was asked for, can flip the decision. We compute it exactly, and…",
+   "url": "https://arxiv.org/abs/2611.21545v1",
+   "source": "arXiv cs.AI",
+   "date": "2026-11-16"
+  },
+  {
+   "title": "Learning to Reason with Predictive Gains for Generative Recommendation",
+   "summary": "Reasoning-enhanced generative recommendation (GR) has attracted increasing attention for leveraging the reasoning capabilities of large language models (LLMs) to improve next-item prediction. However, existing methods primarily optimize reasoning through Group Relative Policy Optimization (GRPO) with rule-based rewards determined by final recommendation performance, which faces two key limitations: (i) unmeasured…",
+   "url": "https://arxiv.org/abs/2611.21441v1",
+   "source": "arXiv cs.AI",
+   "date": "2026-11-16"
+  },
+  {
+   "title": "Shaping AI's Beliefs Before It Generates: Human Sense of Agency in Creative AI",
+   "summary": "AI systems for creative media generation expand human capabilities yet risk diminishing human agency. A core problem is anchoring, where the user's thinking becomes anchored to a polished, generated artifact, shifting the user's role from active authoring to reactive editing. We propose pre-generation belief controls that can empower creators to inspect, revise, and steer the AI's interpretation before any media is…",
+   "url": "https://arxiv.org/abs/2611.21405v1",
+   "source": "arXiv cs.AI",
+   "date": "2026-11-16"
+  },
+  {
+   "title": "SWE-OPD: On-Policy Distillation for Agentic Coding",
+   "summary": "In this work, we study on-policy distillation (OPD) for transferring agentic coding capabilities from a large teacher model to a smaller student model. Prior work has focused primarily on reasoning and short-horizon agentic tasks. We present SWE-OPD, a minimal OPD study for software engineering, where the student interacts with executable repositories and the teacher supervises the prefixes visited by the student.…",
+   "url": "https://arxiv.org/abs/2611.21020v1",
+   "source": "arXiv cs.AI",
+   "date": "2026-11-16"
+  },
+  {
+   "title": "Benchleaking Is Accelerating: Benchmark contamination has worsened sharply in the past month -- from post-training down to pre-training base models",
+   "summary": "Benchmark contamination is not new, but recent model releases show it in a sharper form. We use the term benchleaking for the case in which a benchmark's own test examples enter training data, so that a score reflects recall rather than capability. This differs from benchmaxxing, which optimizes toward a benchmark without seeing its test set. We document two escalations over the past month. First, in post-training,…",
+   "url": "https://arxiv.org/abs/2611.21315v1",
+   "source": "arXiv cs.AI",
+   "date": "2026-11-16"
+  },
+  {
+   "title": "Stream of Belief: Eliciting Collective Intelligence through Latent Belief Dynamics",
+   "summary": "In this work, we view multi-agent reasoning as a process of seeking a collective equilibrium of implicit belief dynamics and introduce Stream of Belief (SoB), where agents maintain continuous latent beliefs and iteratively refine them through communication and reflection. Our method seeks a collective belief state of a multi-agent system where further communication induces no meaningful information propagation.…",
+   "url": "https://arxiv.org/abs/2611.21250v1",
+   "source": "arXiv cs.AI",
+   "date": "2026-11-16"
+  },
+  {
+   "title": "Inference Equivalence and Quotient Coding",
+   "summary": "Incomplete observations can admit multiple physical interpretations without making every task conclusion ambiguous. Recovering all compatible scenes is often unnecessary, whereas indiscriminate compression may change which claims are justified. We ask which distinctions among observation-compatible interpretation sets must be retained to preserve every valid conclusion of a specified task. We first define inference…",
+   "url": "https://arxiv.org/abs/2611.21096v1",
+   "source": "arXiv cs.AI",
+   "date": "2026-11-16"
+  },
+  {
+   "title": "Share your Screen and Talk to Gemini: How Young Learners Interact with Multimodal GenAI While Solving Scratch Tasks",
+   "summary": "Children using Scratch to learn programming can struggle with text-heavy, lengthy explanations and hints during debugging. Verbal interactions based on screen sharing or camera data may be an interesting alternative for supporting learners. We therefore explore the quality, use, and perceptions of fifth- and sixth-graders' verbal interactions with a GenAI tutor. The goal is to investigate the quality and use of the…",
+   "url": "https://arxiv.org/abs/2611.21306v1",
+   "source": "arXiv cs.AI",
+   "date": "2026-11-16"
+  },
+  {
+   "title": "Procedure without Judgment: What Small Language Models Learn under an Exact Verifier",
+   "summary": "When an authorization policy blocks an agent's tool call, the audit log should name the facts that forced the decision and nothing more. For an executable policy over an enumerable context space this minimal sufficient reason can be computed exactly, so an explanation is scored against ground truth rather than a proxy for it. We use that exactness to ask what a model can learn from a verifier that has no error in…",
+   "url": "https://arxiv.org/abs/2611.21529v1",
+   "source": "arXiv cs.AI",
+   "date": "2026-11-16"
+  },
+  {
+   "title": "VisualArtifactSpec 1.0: Evaluating Visual Artifacts under Task Specifications",
+   "summary": "Visual artifact tasks test agents' ability to translate task specifications and source materials into outputs that meet practical needs. Evaluation across artifact families helps distinguish broadly applicable authoring capabilities from strengths confined to a particular medium. We introduce VisualArtifactSpec 1.0 (VAS), a benchmark of 211 creation and modification tasks spanning presentations, static graphics,…",
+   "url": "https://arxiv.org/abs/2611.21382v1",
+   "source": "arXiv cs.AI",
+   "date": "2026-11-16"
+  },
+  {
+   "title": "Turing Agent: Agentic Formal Verification for Mathematical Research",
+   "summary": "Large language models (LLMs) are rapidly advancing mathematical discovery, moving beyond benchmark-level problem solving to tackle frontier research problems. This progress is ushering mathematics into an era of proof abundance, raising a fundamental challenge: how can we ensure the correctness of the ever-growing volume of AI-generated proofs and transform them into trustworthy, machine-verified mathematical…",
+   "url": "https://arxiv.org/abs/2611.21299v1",
+   "source": "arXiv cs.AI",
+   "date": "2026-11-16"
+  },
+  {
+   "title": "CAE-Bench: Benchmarking AI Agents for Reusable CAE Solver Development",
+   "summary": "We developed CAE-Bench, a benchmark to evaluate AI agents on Computer-Aided Engineering (CAE) solver development. A CAE solver is more than a PDE solver; it must be able to generalize across various inputs, such as different boundary conditions, geometries, and material properties. CAE-Bench evaluates the generalizability of AI-developed CAE solvers by providing the same task, such as a heat transfer problem,…",
+   "url": "https://arxiv.org/abs/2611.21273v1",
+   "source": "arXiv cs.AI",
+   "date": "2026-11-16"
+  },
+  {
+   "title": "Language-model agents' beliefs can be manipulated via truthful evidence in open channel",
+   "summary": "Language-model agents' beliefs can be manipulated through open channels such as social media, even when the information they receive is truthful. When agents fill gaps between fragments with self-induced relationships, they may accept those relationships as established facts and pass the resulting rumours to others. Drawing on cognitive theory of narrative understanding and film theory of montage, we introduce…",
+   "url": "https://arxiv.org/abs/2611.21235v1",
+   "source": "arXiv cs.AI",
+   "date": "2026-11-16"
+  },
+  {
+   "title": "Conflict-Aware Multi-Teacher On-Policy Distillation in Aligned Action Spaces for Cross-Game Generalization",
+   "summary": "Zero-shot cross-game generalization aims to consolidate accessible source-game experts into a single vision-language model (VLM) that controls unseen games from raw pixels without target-game parameter updates. While multi-teacher on-policy distillation (MOPD) mitigates offline exposure bias and single-game reinforcement learning (RL) overfitting, scaling it to autoregressive VLMs faces two bottlenecks. First,…",
+   "url": "https://arxiv.org/abs/2611.21094v1",
+   "source": "arXiv cs.AI",
+   "date": "2026-11-16"
+  },
+  {
+   "title": "GRACE: Parallel Best-of-N Multi-Agent Analysis of Closed-Form Questions over Dataframes with Guardrail Selection and Adaptive Retry",
+   "summary": "LLM agents answer closed-form questions over a tabular dataframe by writing and executing Python, almost always as a single rollout: one interpretation, one script, one result, accepted without comparison. The few pipelines that produce several candidates reconcile them by answer-agreement voting, which needs a single comparable scalar and always returns one, even when every candidate is wrong. We present GRACE…",
+   "url": "https://arxiv.org/abs/2611.20983v1",
+   "source": "arXiv cs.AI",
+   "date": "2026-11-16"
+  },
+  {
+   "title": "How Developer Personality Shapes the Use of AI Coding Assistants",
+   "summary": "Developers differ in personality traits that shape how they approach software development tasks, yet AI coding assistants either behave uniformly or offer personalization features whose fit with individual developers must be found through trial and error. This is because it remains unclear how personality shapes developers' experiences with AI assistants, and thus which traits personalization should account for. In…",
+   "url": "https://arxiv.org/abs/2611.21240v1",
+   "source": "arXiv cs.AI",
+   "date": "2026-11-16"
+  },
+  {
+   "title": "K2-Horizon: A Frontier Fleet of Open Source Language Models",
+   "summary": "We present K2-Horizon, a fleet of six fully open language models, from a 0.9B dense model to a 375B-A23B MoE, built for general-purpose reasoning and agentic work across math and science, software engineering, deep research, office automation, and beyond. The models lead or are competitive with strong open models of their size on agentic and coding benchmarks. On the modeling side, to strengthen reasoning, we…",
+   "url": "https://arxiv.org/abs/2611.21003v1",
+   "source": "arXiv cs.AI",
+   "date": "2026-11-16"
+  },
+  {
+   "title": "Enterprise AI's real risk isn't autonomous agents. It's the complexity between them.",
+   "summary": "Presented by Gravitee Read more",
+   "url": "https://venturebeat.com/ai/enterprise-ais-real-risk-isnt-autonomous-agents-its-the-complexity-between-them",
+   "source": "VentureBeat",
+   "date": "2026-08-27"
+  },
+  {
+   "title": "When agents act on their own, governance has to live in the data layer",
+   "summary": "Presented by EDB Read more",
+   "url": "https://venturebeat.com/security/when-agents-act-on-their-own-governance-has-to-live-in-the-data-layer",
+   "source": "VentureBeat",
+   "date": "2026-08-27"
+  },
+  {
+   "title": "Orchestration is the new challenge for CX in the age of AI agents",
+   "summary": "Presented by Tata Communications Read more",
+   "url": "https://venturebeat.com/orchestration/orchestration-is-the-new-challenge-for-cx-in-the-age-of-ai-agents",
+   "source": "VentureBeat",
+   "date": "2026-08-26"
+  },
+  {
+   "title": "VentureBeat names Rob Strechay as its first Lead Analyst, expanding its enterprise AI research push",
+   "summary": "Rob Strechay, until recently managing director and principal analyst at theCUBE Research, has joined VentureBeat as our first Lead Analyst and a founding analyst of VentureBeat Research. His arrival is the next step in a deliberate move at VentureBeat toward deeper specialization: analysis built for the technical decision-makers — the directors, VPs, CIOs, and CTOs — who are evaluating, buying, and deploying…",
+   "url": "https://venturebeat.com/ai/venturebeat-names-rob-strechay-as-its-first-lead-analyst-expanding-its-enterprise-ai-research-push",
+   "source": "VentureBeat",
+   "date": "2026-08-19"
+  },
+  {
+   "title": "Google just redesigned the search box for the first time in 25 years — here’s why it matters more than you think.",
+   "summary": "For a quarter century, the Google search box has been one of the most recognizable interfaces in computing: a thin white rectangle, a blinking cursor, a few typed words, and a list of blue links. On Tuesday, Google will formally retire that paradigm. Read more",
+   "url": "https://venturebeat.com/technology/google-just-redesigned-the-search-box-for-the-first-time-in-25-years-heres-why-it-matters-more-than-you-think",
+   "source": "VentureBeat",
+   "date": "2026-05-19"
+  },
+  {
+   "title": "Railway secures $100 million to challenge AWS with AI-native cloud infrastructure",
+   "summary": "Railway, a San Francisco-based cloud platform that has quietly amassed two million developers without spending a dollar on marketing, announced Thursday that it raised $100 million in a Series B funding round, as surging demand for artificial intelligence applications exposes the limitations of legacy cloud infrastructure. Read more",
+   "url": "https://venturebeat.com/infrastructure/railway-secures-usd100-million-to-challenge-aws-with-ai-native-cloud",
+   "source": "VentureBeat",
+   "date": "2026-01-22"
+  },
+  {
+   "title": "Claude Code costs up to $200 a month. Goose does the same thing for free.",
+   "summary": "The artificial intelligence coding revolution comes with a catch: it's expensive. Read more",
+   "url": "https://venturebeat.com/infrastructure/claude-code-costs-up-to-usd200-a-month-goose-does-the-same-thing-for-free",
+   "source": "VentureBeat",
+   "date": "2026-01-19"
+  }
+ ],
+ "featured": [
+  {
+   "title": "K2-Horizon: A Frontier Fleet of Open Source Language Models",
+   "summary": "We present K2-Horizon, a fleet of six fully open language models, from a 0.9B dense model to a 375B-A23B MoE, built for general-purpose reasoning and agentic work across math and science, software engineering, deep research, office automation, and beyond. The models lead or are competitive with strong open models of their size on agentic and coding benchmarks. On the modeling side, to strengthen reasoning, we…",
+   "url": "https://arxiv.org/abs/2611.21003v1",
+   "source": "arXiv cs.AI",
+   "date": "2026-11-16",
+   "tag": "Tecnologia",
+   "title_pt": "K2-Horizon: uma frota de seis modelos de linguagem totalmente abertos",
+   "summary_pt": "Família de seis modelos abertos, de 0,9B densos até 375B (MoE com 23B ativos), voltados a raciocínio e uso geral — mais uma opção open source para produtos."
+  },
+  {
+   "title": "Google just redesigned the search box for the first time in 25 years — here’s why it matters more than you think.",
+   "summary": "For a quarter century, the Google search box has been one of the most recognizable interfaces in computing: a thin white rectangle, a blinking cursor, a few typed words, and a list of blue links. On Tuesday, Google will formally retire that paradigm. Read more",
+   "url": "https://venturebeat.com/technology/google-just-redesigned-the-search-box-for-the-first-time-in-25-years-heres-why-it-matters-more-than-you-think",
+   "source": "VentureBeat",
+   "date": "2026-05-19",
+   "tag": "Produto",
+   "title_pt": "Google redesenha a caixa de busca pela primeira vez em 25 anos — e isso importa mais do que parece",
+   "summary_pt": "A mudança na interface mais reconhecível da computação sinaliza como a busca guiada por IA pode alterar a descoberta de produtos e conteúdo."
+  },
+  {
+   "title": "Railway secures $100 million to challenge AWS with AI-native cloud infrastructure",
+   "summary": "Railway, a San Francisco-based cloud platform that has quietly amassed two million developers without spending a dollar on marketing, announced Thursday that it raised $100 million in a Series B funding round, as surging demand for artificial intelligence applications exposes the limitations of legacy cloud infrastructure. Read more",
+   "url": "https://venturebeat.com/infrastructure/railway-secures-usd100-million-to-challenge-aws-with-ai-native-cloud",
+   "source": "VentureBeat",
+   "date": "2026-01-22",
+   "tag": "Empresas",
+   "title_pt": "Railway levanta US$ 100 milhões para desafiar a AWS com nuvem nativa para IA",
+   "summary_pt": "A plataforma, com 2 milhões de desenvolvedores sem gastar com marketing, quer ser a infraestrutura de nuvem pensada para apps de IA."
+  },
+  {
+   "title": "Claude Code costs up to $200 a month. Goose does the same thing for free.",
+   "summary": "The artificial intelligence coding revolution comes with a catch: it's expensive. Read more",
+   "url": "https://venturebeat.com/infrastructure/claude-code-costs-up-to-usd200-a-month-goose-does-the-same-thing-for-free",
+   "source": "VentureBeat",
+   "date": "2026-01-19",
+   "tag": "Tendência",
+   "title_pt": "Claude Code custa até US$ 200 por mês. O Goose faz o mesmo de graça",
+   "summary_pt": "A corrida dos assistentes de código esbarra no custo, e alternativas gratuitas ganham espaço entre desenvolvedores."
+  },
+  {
+   "title": "Benchleaking Is Accelerating: Benchmark contamination has worsened sharply in the past month -- from post-training down to pre-training base models",
+   "summary": "Benchmark contamination is not new, but recent model releases show it in a sharper form. We use the term benchleaking for the case in which a benchmark's own test examples enter training data, so that a score reflects recall rather than capability. This differs from benchmaxxing, which optimizes toward a benchmark without seeing its test set. We document two escalations over the past month. First, in post-training,…",
+   "url": "https://arxiv.org/abs/2611.21315v1",
+   "source": "arXiv cs.AI",
+   "date": "2026-11-16",
+   "tag": "Tendência",
+   "title_pt": "Benchleaking está acelerando: a contaminação de benchmarks piorou muito no último mês",
+   "summary_pt": "Estudo indica contaminação crescente de benchmarks, inclusive em modelos-base — cautela ao escolher modelos só pelo ranking."
+  },
+  {
+   "title": "SWE-OPD: On-Policy Distillation for Agentic Coding",
+   "summary": "In this work, we study on-policy distillation (OPD) for transferring agentic coding capabilities from a large teacher model to a smaller student model. Prior work has focused primarily on reasoning and short-horizon agentic tasks. We present SWE-OPD, a minimal OPD study for software engineering, where the student interacts with executable repositories and the teacher supervises the prefixes visited by the student.…",
+   "url": "https://arxiv.org/abs/2611.21020v1",
+   "source": "arXiv cs.AI",
+   "date": "2026-11-16",
+   "tag": "Tecnologia",
+   "title_pt": "SWE-OPD: destilação on-policy para programação com agentes",
+   "summary_pt": "Transfere a capacidade de agentes de código de um modelo grande para um menor — caminho para agentes de código mais baratos."
+  },
+  {
+   "title": "Harness Leverage Across Model Size: A Ladder of Five Local Agent Harnesses from 0.75B to 4.7B",
+   "summary": "A harness turns a model into a system that completes tasks: it builds the prompt, exposes tools and decides when work is done. Harness comparisons hold the model fixed. Model comparisons hold the harness fixed. We vary both: five shipped harnesses, 18 artifact-producing tasks, four locally deployable open-weight models from 0.75B to 4.7B and a 35.5B anchor, with one deterministic checker scoring all 360 ladder…",
+   "url": "https://arxiv.org/abs/2611.21407v1",
+   "source": "arXiv cs.AI",
+   "date": "2026-11-16",
+   "tag": "Produto",
+   "title_pt": "Alavanca do harness por tamanho de modelo: cinco harnesses locais de 0,75B a 4,7B",
+   "summary_pt": "Compara como o “harness” (prompt, ferramentas e critério de término) transforma modelos pequenos em sistemas que completam tarefas."
+  }
+ ],
+ "secondary": [
+  {
+   "title": "Sage S2.1 Flash Technical Report",
+   "url": "https://arxiv.org/abs/2611.21072v1",
+   "source": "arXiv cs.AI",
+   "date": "2026-11-16",
+   "tag": "Tecnologia",
+   "title_pt": "Relatório técnico do Sage S2.1 Flash"
+  },
+  {
+   "title": "System 1 agents: a method for local, reliable and fast agentic AI",
+   "url": "https://arxiv.org/abs/2611.21053v1",
+   "source": "arXiv cs.AI",
+   "date": "2026-11-16",
+   "tag": "Produto",
+   "title_pt": "Agentes “Sistema 1”: método para IA agêntica local, confiável e rápida"
+  },
+  {
+   "title": "Hivemind: A Federated Protocol for AI-Mediated Tacit Knowledge Sharing in Organisations",
+   "url": "https://arxiv.org/abs/2611.20988v1",
+   "source": "arXiv cs.AI",
+   "date": "2026-11-16",
+   "tag": "Tecnologia",
+   "title_pt": "Hivemind: protocolo federado para compartilhar conhecimento tácito entre agentes de IA"
+  },
+  {
+   "title": "Safe Resemblance, Silent Propagation: Limits of Text-Similarity Guardrails for AI Agent Safety",
+   "url": "https://arxiv.org/abs/2611.21520v1",
+   "source": "arXiv cs.AI",
+   "date": "2026-11-16",
+   "tag": "Pesquisa",
+   "title_pt": "Semelhança segura, propagação silenciosa: limites de guardrails por similaridade de texto"
+  },
+  {
+   "title": "Language-model agents' beliefs can be manipulated via truthful evidence in open channel",
+   "url": "https://arxiv.org/abs/2611.21235v1",
+   "source": "arXiv cs.AI",
+   "date": "2026-11-16",
+   "tag": "Pesquisa",
+   "title_pt": "Crenças de agentes de linguagem podem ser manipuladas com evidências verdadeiras em canais abertos"
+  },
+  {
+   "title": "VisualArtifactSpec 1.0: Evaluating Visual Artifacts under Task Specifications",
+   "url": "https://arxiv.org/abs/2611.21382v1",
+   "source": "arXiv cs.AI",
+   "date": "2026-11-16",
+   "tag": "Produto",
+   "title_pt": "VisualArtifactSpec 1.0: avaliando artefatos visuais a partir de especificações de tarefa"
+  },
+  {
+   "title": "CAE-Bench: Benchmarking AI Agents for Reusable CAE Solver Development",
+   "url": "https://arxiv.org/abs/2611.21273v1",
+   "source": "arXiv cs.AI",
+   "date": "2026-11-16",
+   "tag": "Pesquisa",
+   "title_pt": "CAE-Bench: avaliando agentes de IA no desenvolvimento de solvers de engenharia"
+  },
+  {
+   "title": "How Developer Personality Shapes the Use of AI Coding Assistants",
+   "url": "https://arxiv.org/abs/2611.21240v1",
+   "source": "arXiv cs.AI",
+   "date": "2026-11-16",
+   "tag": "Produto",
+   "title_pt": "Como a personalidade do desenvolvedor molda o uso de assistentes de código com IA"
+  },
+  {
+   "title": "VentureBeat names Rob Strechay as its first Lead Analyst, expanding its enterprise AI research push",
+   "url": "https://venturebeat.com/ai/venturebeat-names-rob-strechay-as-its-first-lead-analyst-expanding-its-enterprise-ai-research-push",
+   "source": "VentureBeat",
+   "date": "2026-08-19",
+   "tag": "Empresas",
+   "title_pt": "VentureBeat nomeia Rob Strechay como primeiro Lead Analyst, ampliando pesquisa em IA corporativa"
+  },
+  {
+   "title": "Jev-as-a-Reward: Validating Probabilistic Safety Judges for Reinforcement Learning",
+   "url": "https://arxiv.org/abs/2611.20955v1",
+   "source": "arXiv cs.AI",
+   "date": "2026-11-16",
+   "tag": "Pesquisa",
+   "title_pt": "Jev-as-a-Reward: validando juízes probabilísticos de segurança para aprendizado por reforço"
+  },
+  {
+   "title": "Turing Agent: Agentic Formal Verification for Mathematical Research",
+   "url": "https://arxiv.org/abs/2611.21299v1",
+   "source": "arXiv cs.AI",
+   "date": "2026-11-16",
+   "tag": "Tecnologia",
+   "title_pt": "Turing Agent: verificação formal agêntica para pesquisa matemática"
+  },
+  {
+   "title": "Learning to Reason with Predictive Gains for Generative Recommendation",
+   "url": "https://arxiv.org/abs/2611.21441v1",
+   "source": "arXiv cs.AI",
+   "date": "2026-11-16",
+   "tag": "Produto",
+   "title_pt": "Aprendendo a raciocinar com ganhos preditivos em recomendação generativa"
+  },
+  {
+   "title": "InclusionMed: Benchmarking AI for Inclusive Healthcare",
+   "url": "https://arxiv.org/abs/2611.21218v1",
+   "source": "arXiv cs.AI",
+   "date": "2026-11-16",
+   "tag": "Pesquisa",
+   "title_pt": "InclusionMed: benchmark de IA para saúde inclusiva"
+  }
+ ],
+ "summary": "Open-weight models keep scaling (K2-Horizon up to 375B MoE), cheaper coding agents gain ground, and new evidence suggests benchmark contamination is getting worse. VentureBeat's feed was stale today (latest real items from earlier in 2026).",
+ "summary_pt": "Modelos abertos seguem crescendo (K2-Horizon chega a 375B em MoE), agentes de código mais baratos ganham espaço e um novo estudo aponta que a contaminação de benchmarks está piorando — vale desconfiar de rankings. Observação: o feed do VentureBeat veio defasado hoje (itens reais mais recentes são de 2026, não de hoje), então o painel pende para pesquisa do arXiv."
+}
